@@ -12,8 +12,8 @@
 
 ## 路由器端配置
 
-![](https://raw.githubusercontent.com/wangyu-/UDPspeeder/master/images/cn/merlin1.jpg)
-![](https://raw.githubusercontent.com/wangyu-/UDPspeeder/master/images/cn/merlin3.jpg)
+![](https://raw.githubusercontent.com/FQrabbit/UDPspeeder/master/images/cn/merlin1.jpg)
+![](https://raw.githubusercontent.com/FQrabbit/UDPspeeder/master/images/cn/merlin3.jpg)
 
 另外，必须在路由器端开启游戏模式，才能使用UDPspeeder和udp2raw。
 
@@ -29,4 +29,4 @@
 
 这个教程里的参数 `-f2:4 --timeout 0`是给游戏用的，如果你有其他需求，可以自行调整参数：
 
-https://github.com/wangyu-/UDPspeeder/wiki/推荐设置
+https://github.com/FQrabbit/UDPspeeder/wiki/推荐设置
